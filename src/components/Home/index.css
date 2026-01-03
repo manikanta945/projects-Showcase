@@ -1,0 +1,54 @@
+.header {
+  background-color: #f1f5f9;
+  padding: 10px;
+}
+
+.container {
+  background-color: white;
+  height: 80vh;
+  width: 100vw;
+}
+
+.droupDown {
+  display: flex;
+  width: 30vw;
+  font-size: 40px;
+  margin: 50px;
+}
+
+ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100vw;
+  flex-wrap: wrap;
+  padding-right: 30px;
+}
+
+li {
+  list-style-type: none;
+}
+
+.loader {
+  display: flex;
+  font-size: 100px;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.img-failure {
+  height: 40vh;
+}
+.flex {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+}
+
+.btn {
+  background-color: blue;
+  color: white;
+  border-radius: 10px;
+}
